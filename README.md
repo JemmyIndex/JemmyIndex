@@ -27,11 +27,21 @@
 
 ## What We're Building
 
-**Verser** is a panel for managing game servers locally.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/verser-logo-dark.png">
+  <img src="./assets/verser-logo.png" alt="Verser" width="180">
+</picture>
+
+A panel for managing game servers locally.
 
 ## Open Source Contributions
 
 <a href="https://github.com/microsoft/TypeScript"><img src="./assets/typescript-contribution.svg" alt="microsoft/TypeScript, a typed superset of JavaScript" width="440"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JemmyIndex/JemmyIndex/contribution-snake/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/JemmyIndex/JemmyIndex/contribution-snake/snake.svg" alt="Animated snake eating squares on the JemmyIndex GitHub contribution calendar." width="840">
+</picture>
 
 <!--
 Claude icon: https://www.claude.com/icon.svg
