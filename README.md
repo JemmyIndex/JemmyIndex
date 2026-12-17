@@ -39,6 +39,7 @@ A panel for managing game servers locally.
 ## Open Source Contributions
 
 <a href="https://github.com/microsoft/TypeScript"><img src="./assets/typescript-contribution.svg" alt="microsoft/TypeScript, a typed superset of JavaScript" width="440"></a>
+<a href="https://github.com/xinghaix/CLIProxyAPI-Plugins-Store"><img src="./assets/cliproxyapi-plugins-store-contribution.svg" alt="xinghaix/CLIProxyAPI-Plugins-Store, a registry of third-party plugins for CLIProxyAPI" width="440"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JemmyIndex/JemmyIndex/contribution-snake/snake-dark.svg">
