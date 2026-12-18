@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="418" height="110" viewBox="-2 0 418 110" role="img" aria-labelledby="title">
-  <title id="title">xinghaix/CLIProxyAPI-Plugins-Store</title>
+  <title id="title">router-for-me/CLIProxyAPI-Plugins-Store</title>
   <style>
     .paper { fill: #fff2e7; }
     .title { fill: #40281e; }
@@ -14,7 +14,7 @@
   </style>
   <rect width="414" height="110" rx="12" class="paper"/>
   <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-    <text x="21" y="43" class="owner" font-size="14" font-weight="600">xinghaix</text>
+    <text x="21" y="43" class="owner" font-size="14" font-weight="600">router-for-me</text>
     <text x="20" y="72" class="title" font-size="21" font-weight="700" letter-spacing="-.45">CLIProxyAPI-Plugins-Store</text>
   </g>
   <g transform="translate(314 10) scale(2)" aria-hidden="true">
