@@ -1,15 +1,10 @@
-<h1 align="center">Jemmy</h1>
-
-<p align="center">Game frontend engineer · tools · open source</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00D4FF&height=190&section=header&text=Jemmy&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Game%20frontend%20%7C%20tools%20%7C%20open%20source&descAlignY=60" alt="Jemmy — game frontend, tools, and open source" />
+</div>
 
 <p align="center">
   <a href="https://github.com/JemmyIndex"><img src="https://img.shields.io/badge/GitHub-JemmyIndex-181717?style=flat-square&logo=github&logoColor=white" alt="JemmyIndex on GitHub" /></a>
-  <a href="https://github.com/JemmyIndex/Verser"><img src="https://img.shields.io/badge/Featured-Verser-6C63FF?style=flat-square&logo=github&logoColor=white" alt="Verser" /></a>
 </p>
-
-### Selected work
-
-[Verser](https://github.com/JemmyIndex/Verser) is a local control panel for game servers and everyday development workflows.
 
 ### Open-source contributions
 
@@ -31,3 +26,8 @@
   <img src="https://img.shields.io/badge/Electron-191919?style=flat-square&logo=electron&logoColor=9FEAF9" alt="Electron" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JemmyIndex/JemmyIndex/contribution-snake/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/JemmyIndex/JemmyIndex/contribution-snake/snake.svg" alt="JemmyIndex contribution calendar snake" width="840">
+</picture>
