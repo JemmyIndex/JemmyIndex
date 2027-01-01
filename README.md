@@ -1,5 +1,5 @@
-﻿<div align="center">
-  <img src="./assets/jemmy-banner.svg" alt="Jemmy — game frontend, tools, and open source" width="960" />
+<div align="center">
+  <img src="./assets/jemmy-quote-banner.svg" alt="Jemmy — game frontend, tools, and open source" width="960" />
 </div>
 
 ### Open-source contributions
