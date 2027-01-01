@@ -23,20 +23,13 @@
     <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="18"/>
     </filter>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#02040d" flood-opacity=".55"/>
-    </filter>
     <style>
       .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; }
       .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
-      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 3px; fill: #a7b8d0; }
       .quote { font-size: 34px; font-weight: 400; letter-spacing: -.7px; fill: #f7f9ff; }
       .cite { font-size: 16px; font-weight: 600; letter-spacing: 1px; fill: #b8c9e0; }
-      .tiny { font-size: 10px; font-weight: 700; letter-spacing: 2px; fill: #95aac5; }
       .breathe { animation: breathe 6s ease-in-out infinite; }
-      .float { animation: float 7s ease-in-out infinite; }
       @keyframes breathe { 0%, 100% { opacity: .22; transform: scale(.94); } 50% { opacity: .56; transform: scale(1.05); } }
-      @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
     </style>
   </defs>
 
@@ -46,18 +39,11 @@
   <circle class="breathe" cx="1070" cy="92" r="62" fill="none" stroke="#b6c2ff" stroke-opacity=".28"/>
   <circle class="breathe" cx="1070" cy="92" r="88" fill="none" stroke="#b6c2ff" stroke-opacity=".11"/>
 
-  <g transform="translate(92 84)">
-    <text class="quote serif" x="0" y="72">Sometimes you will never know</text>
-    <text class="quote serif" x="0" y="120">the value of a moment until it</text>
-    <text class="quote serif" x="0" y="168">becomes a memory.</text>
-    <text class="cite sans" x="4" y="214">— DR. SEUSS</text>
-  </g>
-
-  <g transform="translate(905 214)" class="float" filter="url(#shadow)">
-    <rect width="210" height="74" rx="18" fill="#111e35" fill-opacity=".9" stroke="#aebeff" stroke-opacity=".25"/>
-    <circle cx="28" cy="28" r="5" fill="#7ee8d2"/>
-    <text class="tiny sans" x="45" y="32">KEEP THE MOMENT</text>
-    <path d="M28 52H181" stroke="url(#edge)" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(92 58)">
+    <text class="quote serif" x="0" y="80">Sometimes you will never know</text>
+    <text class="quote serif" x="0" y="128">the value of a moment until it</text>
+    <text class="quote serif" x="0" y="176">becomes a memory.</text>
+    <text class="cite sans" x="4" y="220">— DR. SEUSS</text>
   </g>
 
   <path d="M38 309C258 253 372 325 548 286C698 253 760 190 905 166" fill="none" stroke="url(#edge)" stroke-opacity=".35" stroke-width="2"/>
