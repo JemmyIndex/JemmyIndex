@@ -1,10 +1,6 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00D4FF&height=190&section=header&text=Jemmy&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Game%20frontend%20%7C%20tools%20%7C%20open%20source&descAlignY=60" alt="Jemmy — game frontend, tools, and open source" />
+  <img src="./assets/jemmy-banner.svg" alt="Jemmy — game frontend, tools, and open source" width="960" />
 </div>
-
-<p align="center">
-  <a href="https://github.com/JemmyIndex"><img src="https://img.shields.io/badge/GitHub-JemmyIndex-181717?style=flat-square&logo=github&logoColor=white" alt="JemmyIndex on GitHub" /></a>
-</p>
 
 ### Open-source contributions
 

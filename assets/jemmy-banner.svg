@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Jemmy workbench</title>
+  <desc id="desc">A dark, animated workbench banner for Jemmy with a luminous grid, a terminal panel, and the words interfaces, tools, and open source.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.52" stop-color="#101d31"/>
+      <stop offset="1" stop-color="#1e1736"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ee7d8"/>
+      <stop offset="0.52" stop-color="#7c8cff"/>
+      <stop offset="1" stop-color="#ff8fb3"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#1b2a45"/>
+      <stop offset="1" stop-color="#0c1729"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7c8cff" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#7c8cff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#a9c8e8" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="panelShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#020611" flood-opacity=".5"/>
+    </filter>
+    <style>
+      .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+      .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 3.2px; fill: #9db5ca; }
+      .title { font-size: 104px; font-weight: 850; letter-spacing: -6px; fill: #f7fbff; }
+      .subtitle { font-size: 20px; font-weight: 500; letter-spacing: .4px; fill: #c3d4e5; }
+      .tiny { font-size: 10px; font-weight: 700; letter-spacing: 1.8px; fill: #8fa9c1; }
+      .code { font-size: 14px; fill: #d8e7f5; }
+      .float { animation: float 6s ease-in-out infinite; }
+      .pulse { animation: pulse 4s ease-in-out infinite; }
+      .scan { animation: scan 4.8s linear infinite; }
+      @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+      @keyframes pulse { 0%, 100% { opacity: .22; } 50% { opacity: .62; } }
+      @keyframes scan { 0% { transform: translateX(-230px); opacity: 0; } 16% { opacity: .8; } 84% { opacity: .8; } 100% { transform: translateX(390px); opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#background)"/>
+  <rect x="20" y="20" width="1160" height="320" rx="22" fill="url(#grid)"/>
+  <ellipse class="pulse" cx="875" cy="72" rx="250" ry="180" fill="url(#aura)" filter="url(#softGlow)"/>
+  <ellipse class="pulse" cx="295" cy="340" rx="220" ry="110" fill="#6ee7d8" opacity=".08" filter="url(#softGlow)"/>
+
+  <g transform="translate(74 66)" class="sans">
+    <text class="eyebrow" x="0" y="0">JEMMYINDEX / WORKBENCH</text>
+    <text class="title" x="-5" y="118">JEMMY</text>
+    <text class="subtitle" x="3" y="160">interfaces · tools · open source</text>
+    <g transform="translate(4 190)">
+      <rect width="206" height="32" rx="16" fill="#15283e" stroke="#6ee7d8" stroke-opacity=".42"/>
+      <circle cx="19" cy="16" r="4" fill="#6ee7d8"/>
+      <text class="tiny" x="34" y="20" fill="#b7f7ee">CRAFT / SHIP / CONTRIBUTE</text>
+    </g>
+  </g>
+
+  <g transform="translate(738 52)" class="float" filter="url(#panelShadow)">
+    <rect width="382" height="252" rx="22" fill="url(#panel)" stroke="#9eb9dc" stroke-opacity=".25"/>
+    <rect x="20" y="18" width="342" height="26" rx="13" fill="#081221" stroke="#9eb9dc" stroke-opacity=".12"/>
+    <circle cx="36" cy="31" r="4" fill="#ff8fb3"/>
+    <circle cx="51" cy="31" r="4" fill="#ffd27d"/>
+    <circle cx="66" cy="31" r="4" fill="#6ee7d8"/>
+    <text class="tiny mono" x="88" y="35">JEMMY / LOCAL SESSION</text>
+    <g transform="translate(28 76)" class="mono">
+      <text class="code" y="0"><tspan fill="#6ee7d8">01</tspan><tspan dx="18">build(ideas)</tspan></text>
+      <text class="code" y="31"><tspan fill="#7c8cff">02</tspan><tspan dx="18">make(it_clear)</tspan></text>
+      <text class="code" y="62"><tspan fill="#ff8fb3">03</tspan><tspan dx="18">ship(with_care)</tspan></text>
+      <text class="code" y="93"><tspan fill="#6ee7d8">04</tspan><tspan dx="18">contribute()</tspan><tspan fill="#6ee7d8">▌</tspan></text>
+    </g>
+    <path d="M28 190H354" stroke="#9eb9dc" stroke-opacity=".16"/>
+    <text class="tiny" x="28" y="219">SMALL DETAILS / LONG LIFETIME</text>
+    <rect class="scan" x="0" y="191" width="112" height="1.5" rx=".75" fill="url(#accent)"/>
+  </g>
+
+  <path d="M34 310C246 255 356 326 520 286C610 264 672 212 738 178" fill="none" stroke="url(#accent)" stroke-opacity=".36" stroke-width="2"/>
+  <path d="M34 320C246 265 356 336 520 296C610 274 672 222 738 188" fill="none" stroke="url(#accent)" stroke-opacity=".1" stroke-width="9"/>
+  <circle cx="738" cy="178" r="5" fill="#6ee7d8" class="pulse"/>
+</svg>
