@@ -1,0 +1,61 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Jemmy</title>
+  <desc id="desc">A dark editorial banner for Jemmy, a game frontend engineer and open-source contributor.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b2d"/>
+      <stop offset="0.55" stop-color="#172e43"/>
+      <stop offset="1" stop-color="#2b1f3e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9f80"/>
+      <stop offset="1" stop-color="#69d6d0"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#233d54"/>
+      <stop offset="1" stop-color="#14283c"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#b9e5e1" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#050b14" flood-opacity=".45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="1000" cy="48" r="160" fill="#ff8d73" opacity=".14" filter="url(#blur)"/>
+  <circle cx="780" cy="310" r="190" fill="#5dd2d2" opacity=".12" filter="url(#blur)"/>
+  <rect x="28" y="28" width="1144" height="304" rx="20" fill="url(#grid)"/>
+  <path d="M28 267C238 197 340 323 528 232C670 164 770 86 1172 120" fill="none" stroke="url(#glow)" stroke-opacity=".27" stroke-width="2"/>
+  <path d="M28 278C240 208 349 333 532 243C686 168 784 101 1172 134" fill="none" stroke="url(#glow)" stroke-opacity=".12" stroke-width="10"/>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text x="82" y="86" fill="#9cc9c9" font-size="14" font-weight="700" letter-spacing="3.2">JEMMYINDEX / PROFILE</text>
+    <text x="76" y="190" fill="#f4f8f7" font-size="112" font-weight="800" letter-spacing="-6">JEMMY</text>
+    <text x="84" y="233" fill="#d5e8e5" font-size="22" font-weight="500">Game frontend · tools · open source</text>
+    <g transform="translate(84 270)">
+      <rect width="238" height="34" rx="17" fill="#f6a17f"/>
+      <text x="18" y="22" fill="#162033" font-size="12" font-weight="800" letter-spacing="1.3">SHIPPING SMALL, SHARP THINGS</text>
+    </g>
+  </g>
+
+  <g transform="translate(770 58)" filter="url(#shadow)">
+    <rect width="330" height="232" rx="18" fill="url(#panel)" stroke="#b5e1dd" stroke-opacity=".22"/>
+    <rect x="22" y="20" width="286" height="22" rx="11" fill="#0d1c2c"/>
+    <circle cx="36" cy="31" r="4" fill="#f6a17f"/>
+    <circle cx="50" cy="31" r="4" fill="#f2d27b"/>
+    <circle cx="64" cy="31" r="4" fill="#69d6d0"/>
+    <text x="88" y="35" fill="#7e9bad" font-size="10" letter-spacing="1.5">WORKBENCH / 01</text>
+    <g transform="translate(28 70)" font-family="'SFMono-Regular', Consolas, monospace" font-size="14">
+      <text y="0" fill="#69d6d0">01</text><text x="30" y="0" fill="#e7f0ee">build(ideas)</text>
+      <text y="30" fill="#69d6d0">02</text><text x="30" y="30" fill="#f6a17f">ship(with care)</text>
+      <text y="60" fill="#69d6d0">03</text><text x="30" y="60" fill="#e7f0ee">contribute()</text>
+    </g>
+    <path d="M28 166H302" stroke="#b5e1dd" stroke-opacity=".16"/>
+    <text x="28" y="194" fill="#9cc9c9" font-size="11" font-weight="700" letter-spacing="1.8">MAKE IT CLEAR · MAKE IT LAST</text>
+  </g>
+</svg>

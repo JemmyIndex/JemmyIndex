@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 184" role="img" aria-labelledby="title">
+  <title id="title">getpaseo/paseo contribution</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102b36"/><stop offset="1" stop-color="#173e4b"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#69d6d0"/><stop offset="1" stop-color="#f6a17f"/></linearGradient>
+  </defs>
+  <rect width="560" height="184" rx="24" fill="url(#bg)"/>
+  <path d="M0 148C127 91 210 180 317 112C407 55 480 88 560 43V184H0Z" fill="#69d6d0" opacity=".09"/>
+  <path d="M0 148C127 91 210 180 317 112C407 55 480 88 560 43" fill="none" stroke="url(#line)" stroke-opacity=".58" stroke-width="2"/>
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text x="30" y="38" fill="#9de8df" font-size="12" font-weight="800" letter-spacing="2.2">OPEN SOURCE / 03</text>
+    <text x="30" y="86" fill="#f5fffd" font-size="30" font-weight="800">Paseo</text>
+    <text x="30" y="115" fill="#b8e1de" font-size="14">Agent workspaces &amp; developer tools</text>
+    <text x="30" y="153" fill="#69d6d0" font-size="12" font-weight="700">getpaseo/paseo</text>
+  </g>
+  <g transform="translate(456 30)">
+    <rect width="70" height="70" rx="18" fill="#69d6d0"/>
+    <path d="M20 47V26l15-9 15 9v21l-15 9-15-9Zm8-4 7 4 7-4V30l-7-4-7 4v13Z" fill="#10303a"/>
+  </g>
+</svg>

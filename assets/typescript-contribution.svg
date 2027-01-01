@@ -1,34 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="418" height="110" viewBox="-2 0 418 110" role="img" aria-labelledby="title">
-  <title id="title">microsoft/TypeScript</title>
-  <style>
-    .paper { fill: #edf5ff; }
-    .title { fill: #142e4f; }
-    .owner { fill: #285797; }
-    .pixel { fill: #d3e5ff; }
-    @media (prefers-color-scheme: dark) {
-      .paper { fill: #15273e; }
-      .title { fill: #f5f8fd; }
-      .owner { fill: #87c9ff; }
-      .pixel { fill: #24549a; opacity: .5; }
-    }
-  </style>
-  <rect width="414" height="110" rx="12" class="paper"/>
-  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-    <text x="21" y="43" class="owner" font-size="14" font-weight="600">microsoft</text>
-    <text x="20" y="72" class="title" font-size="21" font-weight="700" letter-spacing="-.45">TypeScript</text>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 184" role="img" aria-labelledby="title">
+  <title id="title">microsoft/TypeScript contribution</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101f3b"/><stop offset="1" stop-color="#183a68"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#69b5fc"/><stop offset="1" stop-color="#a9f0ff"/></linearGradient>
+  </defs>
+  <rect width="560" height="184" rx="24" fill="url(#bg)"/>
+  <path d="M0 142C112 90 176 178 300 114C391 67 471 82 560 40V184H0Z" fill="#69b5fc" opacity=".08"/>
+  <path d="M0 142C112 90 176 178 300 114C391 67 471 82 560 40" fill="none" stroke="url(#line)" stroke-opacity=".55" stroke-width="2"/>
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text x="30" y="38" fill="#9bdcff" font-size="12" font-weight="800" letter-spacing="2.2">OPEN SOURCE / 01</text>
+    <text x="30" y="86" fill="#f6f9ff" font-size="30" font-weight="800">TypeScript</text>
+    <text x="30" y="115" fill="#b8d0eb" font-size="14">Compiler tooling &amp; developer experience</text>
+    <text x="30" y="153" fill="#78bdf6" font-size="12" font-weight="700">microsoft/typescript</text>
   </g>
-  <g transform="translate(314 10) scale(2)" aria-hidden="true">
-    <path class="pixel" d="M7 40h27v1h3v2h-3v1H7v-1H4v-2h3z"/>
-    <path fill="#69b5fc" d="M3 4h1v2h2v1H4v2H3V7H1V6h2zm34 20h1v2h2v1h-2v2h-1v-2h-2v-1h2zM32 1h2v2h-2zM1 30h2v2H1z"/>
-    <path fill="#153561" d="M8 6h20v2h2v2h2v25h-2v2H7v-2H5V8h3z"/>
-    <path fill="#24549a" d="M8 7h19v2h2v2h2v23h-2v2H8z"/>
-    <path fill="#438ce4" d="M8 7h18v2h2v2h1v22H7V9h1z"/>
-    <path fill="#9ee4ff" d="M8 7h18v1H8v25H7V9h1z"/>
-    <path fill="#69b5fc" d="M8 8h18v1H8zm0 17h20v2H8z"/>
-    <path fill="#153561" d="M9 10h17v1h1v13H9zM12 29h12v4H12z"/>
-    <path fill="#24549a" d="M10 11h16v12H10z"/>
-    <path fill="#fff" d="M10 13h8v2h-3v7h-2v-7h-3zm11 0h5v2h-5v2h4v1h1v3h-1v1h-6v-2h5v-1h-4v-1h-1v-4h2z"/>
-    <path fill="#9ee4ff" d="M7 25h1v1H7zm0 2h1v1H7zm20-2h2v1h-2zm0 2h2v1h-2z"/>
-    <path fill="#ffda82" d="M13 30h1v3h-1zm2 0h1v3h-1zm2 0h1v3h-1zm2 0h1v3h-1zm2 0h1v3h-1z"/>
+  <g transform="translate(456 30)">
+    <rect width="70" height="70" rx="18" fill="#69b5fc"/>
+    <text x="10" y="53" fill="#10213d" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="35" font-weight="900">TS</text>
   </g>
 </svg>
